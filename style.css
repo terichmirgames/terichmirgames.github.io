@@ -1,0 +1,52 @@
+:root {
+  --bg: #070a16;
+  --panel: #10142a;
+  --line: #262c4a;
+  --text: #eef1ff;
+  --dim: #9aa3c7;
+  --red: #ff3b57;
+  --blue: #3f8cff;
+  --gold: #ffd84d;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--blue); }
+a:hover { color: #7fb0ff; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+header.site {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding-bottom: 16px; border-bottom: 1px solid var(--line); margin-bottom: 24px;
+}
+header.site .brand { font-weight: 800; letter-spacing: .04em; color: var(--text); text-decoration: none; margin-right: auto; }
+header.site nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 14px; }
+header.site nav a { color: var(--dim); text-decoration: none; }
+header.site nav a:hover, header.site nav a[aria-current] { color: var(--text); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 6px; }
+.meta { color: var(--dim); font-size: 14px; margin: 0 0 24px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 16px 0; }
+.card.warn { border-color: #5a4a1a; }
+ol, ul { padding-left: 22px; }
+li { margin: 4px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 16px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--dim); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+.hero { display: flex; gap: 20px; align-items: center; flex-wrap: wrap; margin: 8px 0 24px; }
+.hero img { width: 120px; height: 120px; border-radius: 26px; }
+.hero h1 { font-size: 40px; letter-spacing: .03em; }
+.hero h1 span { color: var(--red); }
+.hero p { margin: 4px 0 0; color: var(--dim); }
+code, .id { font-family: ui-monospace, Menlo, Consolas, monospace; background: #1a1f3d; padding: 1px 6px; border-radius: 6px; }
+footer.site { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 13px; }
+a.card.game { display: flex; gap: 14px; align-items: center; color: var(--text); text-decoration: none; }
+a.card.game:hover { border-color: var(--blue); }
+a.card.game img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+a.card.game .sub { color: var(--dim); font-size: 14px; }
